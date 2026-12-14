@@ -5,7 +5,7 @@
 <br clear="both">
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&duration=3500&pause=1000&color=B7791F&center=true&vCenter=true&width=900&lines=Aspiring+Cybersecurity+Professional;Aspiring+IT+Support+Specialist;Security%2B+Certified;Helping+to+build+a+more+secure+digital+future.;Est.+2026" /> 
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&duration=3500&pause=1000&color=B7791F&center=true&vCenter=true&width=900&lines=Security%2B+Certified;Learning.+Building.+Documenting.;Est.+2026" /> 
 </p>
 
 <p align="center">
@@ -16,46 +16,21 @@
   />
 </p>
 
-Welcome to my cybersecurity portfolio! (^◡^)ﾉ I'm Earnest, an aspiring cybersecurity professional exploring defensive security, threat detection, and identity & access management.
+Hi, Earnest here!
 
-This space is where I document what I'm learning, building, and breaking (on purpose). Here you'll find security labs, technical write-ups, home lab projects, and other hands-on experiments. Right now, I'm working toward the CompTIA CySA+ certification and expanding my home lab environment. As I continue to grow, I plan to share experimental security builds, research projects, and practical explorations of emerging defensive technologies. 
-
-I'm actively seeking opportunities as a **Cybersecurity Analyst, IT Support Specialist, or Data Center Technician** where I can apply analytical thinking, technical troubleshooting, and security best practices to support secure and reliable operations. 
+I'm an early-career technology professional with interests in cybersecurity, IT operations, and infrastructure support. This repository serves as a central hub for documenting my hands-on work, including security labs, technical write-ups, and home lab projects.  
 
 <br>
 
-<p align="left">
-<img
-align="left"
-width="52%"
-    src="https://awesome-github-stats.azurewebsites.net/user-stats/earnesttavares?cardType=level&theme=nord&fontFamily=Roboto%20Slab&preferLogin=true"
-    alt="Earnest Tavares GitHub Stats"/>
-</p>
+CURRENTLY WORKING ON
+- **Certification:** Preparing for the CompTIA CySA+ certification
+- **Home Lab:** Expanding my home lab environment to develop practical skills in security monitoring, incident response, and system administration.
 
-<div align="center">
+<br>
 
-![Toolkit](https://img.shields.io/badge/Tech_Stack-222D3E?style=for-the-badge)
+CAREER GOALS <br>
 
-![CompTIA Badge](https://img.shields.io/badge/CompTIA-C8202F?logo=comptia&logoColor=fff&style=flat)
-![Security+](https://img.shields.io/badge/Security%2B-ffffff?style=flat&labelColor=%23b30000) 
-
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?logo=kalilinux&logoColor=fff)
-![Ubuntu Badge](https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=fff&style=flat)
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,bash,python,github,raspberrypi" />
-</p>
-
-</div>
-
-<br><br>
-
-<div align="center"><h3>📀FEATURED PROJECTS📀</h3></div>
-
-| **Repository** 🔗 | **Description** | **Skills** |
-| :--- | :--- | :--- | 
-| *[HomeCyberLab_Kyanite](https://github.com/earnesttavares/HomeCyberLab_Kyanite)* 🔬 | First cybersecurity home lab environment named Kyanite. | Kali Linux, Network Analysis, Threat Detection, Security Monitoring, Log Analysis |  
-| *[Cybersec Portfolio Website](https://github.com/earnesttavares/earnesttavares.github.io)* 💻💼 | Personal cyberfolio showcasing cybersecurity projects, labs, and technical writeups. | GitHub Pages, HTML/CSS, Markdown, Technical Documentation, Technical Writing | 
+I am actively seeking opportunities as a **Cybersecurity Analyst, IT Support Specialist, or Data Center Technician**. I bring strong analytical thinking, methodical troubleshooting, and a commitment to security best practices to support secure and reliable operations. 
 
 <br>
 
@@ -65,26 +40,25 @@ width="52%"
 
 ### 🏛️ EDUCATION
 
-🌐 Information Security Analyst Training Program<br>
+🎓 Information Security Analyst Training Program<br>
 [Correlation One // Jul. 2026] <br>
 &emsp;-Honors Distinction
 
 ---
 
-### 📍CURRENT AREAS OF FOCUS
-
-&emsp;❖ Defensive Security <br>
-&emsp;❖ Cloud Security <br>
-&emsp;❖ Threat Detection & Analysis <br>
-&emsp;❖ Identity & Access Management (IAM) <br>
-&emsp;❖ Home Lab Development <br>
-&emsp;❖ CompTIA CySA+ Preparation <br>
+🎓 Bachelor of Arts (B.A.) in Studio Arts<br>
+[California State University, Fullerton // May 2019] <br>
 
 </td>
 
 <td width="50%" valign="top">
 
 ### 📄 CERTIFICATIONS 
+
+<img src="https://cdn.simpleicons.org/tryhackme/FF4343" width="20" alt="TryHackMe"> THM Virtual Workshop: Building & Breaking Active Directory Basic <br>
+[TryHackMe // Nov. 2026] <br>
+
+---
 
 <img src="https://cdn.simpleicons.org/tryhackme/FF4343" width="20" alt="TryHackMe"> THM Virtual Workshop: Attacking & Defending AWS <br>
 [TryHackMe // Sep. 2026] <br>
@@ -110,6 +84,38 @@ width="52%"
 
 <br>
 
+| 🔗 **FEATURED REPOSITORY** | 📙 **DESCRIPTION** | 🛠️ **SKILLS** |
+| :--- | :--- | :--- | 
+| *[HomeCyberLab_Kyanite](https://github.com/earnesttavares/HomeCyberLab_Kyanite)* | Personal cybersecurity home lab designed for security monitoring, network analysis, and defensive security practice. | Kali Linux, Virtualization, Network Analysis, Security Monitoring, Lab Administration |  
+| *[Cybersec Portfolio Website](https://github.com/earnesttavares/earnesttavares.github.io)* | Professional cybersecurity portfolio featuring labs, technical write-ups, workshops, and home lab projects. | GitHub Pages, HTML/CSS, Jekyll, Markdown, Technical Documentation, Git Version Control | 
+
+<br>
+
+<p align="left">
+<img
+align="left"
+width="52%"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=earnesttavares&theme=tokyonight"
+    alt="Earnest Tavares GitHub Streak Stats"/>
+  </p>
+
+
+<div align="center">
+
+![Toolkit](https://img.shields.io/badge/Tech_Stack-222D3E?style=for-the-badge)
+
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?logo=kalilinux&logoColor=fff)
+![Ubuntu Badge](https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=fff&style=flat)
+
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=plastic&logo=wireshark&logoColor=white)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=plastic&logo=splunk&logoColor=65A637)
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,bash,python,github,raspberrypi" />
+</p>
+
+</div>
+
 <div align="center">
   
 <picture>
@@ -120,12 +126,8 @@ width="52%"
 
 </div>
 
-<p align="right">🖱︎ ₍^. .^₎⟆</p>
-
 <p align="center">
-  <img
-    src="https://hyperweave.app/v1/divider/band/chrome.static?variant=horizon"
-    alt="divider"
-    width="100%"
-  />
+  <img src="https://hyperweave.app/a/inneraura/dividers/zeropoint" width="100%" alt="divider">
 </p>
+
+
