@@ -18,7 +18,7 @@
 
 Hi, Earnest here!
 
-I'm an early-career technology professional with interests in cybersecurity, IT operations, and infrastructure support. This repository serves as a central hub for documenting my hands-on work, including security labs, technical write-ups, and home lab projects.  
+I'm a CompTIA Security+ certified early-career technology professional with interests in cybersecurity, IT operations, and infrastructure support. This repository serves as a central hub for documenting my hands-on work, including security labs, technical write-ups, and home lab projects.  
 
 <br>
 
