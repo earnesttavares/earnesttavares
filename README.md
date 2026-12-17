@@ -16,21 +16,24 @@
   />
 </p>
 
-Hi, Earnest here!
+Hi, Earnest here (^◡^)ﾉ
 
-I'm a CompTIA Security+ certified early-career technology professional with interests in cybersecurity, IT operations, and infrastructure support. This repository serves as a central hub for documenting my hands-on work, including security labs, technical write-ups, and home lab projects.  
+Welcome to my portfolio! I'm an early-career professional transitioning into IT and cybersecurity, with a growing interest in defensive security, threat detection, identity management, and infrastructure support.  
+
+This space documents my hands-on learning journey through labs, technical write-ups, and personal projects. As I continue building my skills, I plan to explore more experimental builds, research projects, and emerging defensive technologies. 
 
 <br>
 
 CURRENTLY WORKING ON ⚒️ 
-- **Certifications:** Preparing for the THM SAL1 certification & CompTIA CySA+ certification
-- **Home Lab:** Expanding my home lab environment to develop practical skills in security monitoring, incident response, and system administration.
+
+- **Certifications:** Preparing for THM SAL1 & CompTIA CySA+. 
+- **Home Lab:** Building and configuring virtual and hardware environments to practice system administration, networking, and defensive security. 
 
 <br>
 
 CAREER GOALS 🏆💼 <br>
 
-I am actively seeking opportunities as a **Cybersecurity Analyst, IT Support Specialist, or Data Center Technician**. I bring strong analytical thinking, methodical troubleshooting, and a commitment to security best practices to support secure and reliable operations. 
+Actively seeking roles as a **Cybersecurity Analyst, IT Support Specialist, or Data Center Technician**. I combine strong analytical troubleshooting with a security-first mindset to keep systems, hardware, and infrastructure running reliably.
 
 <br>
 
