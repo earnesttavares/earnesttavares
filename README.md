@@ -22,13 +22,13 @@ I'm a CompTIA Security+ certified early-career technology professional with inte
 
 <br>
 
-CURRENTLY WORKING ON
+CURRENTLY WORKING ON ⚒️ 
 - **Certifications:** Preparing for the THM SAL1 certification & CompTIA CySA+ certification
 - **Home Lab:** Expanding my home lab environment to develop practical skills in security monitoring, incident response, and system administration.
 
 <br>
 
-CAREER GOALS <br>
+CAREER GOALS 🏆💼 <br>
 
 I am actively seeking opportunities as a **Cybersecurity Analyst, IT Support Specialist, or Data Center Technician**. I bring strong analytical thinking, methodical troubleshooting, and a commitment to security best practices to support secure and reliable operations. 
 
