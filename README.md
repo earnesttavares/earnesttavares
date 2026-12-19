@@ -16,24 +16,22 @@
   />
 </p>
 
-Hi, Earnest here (^◡^)ﾉ
+**Hi, Earnest here (^◡^)ﾉ**
 
-Welcome to my portfolio! I'm an early-career professional transitioning into IT and cybersecurity, with a growing interest in defensive security, threat detection, identity management, and infrastructure support.  
-
-This space documents my hands-on learning journey through labs, technical write-ups, and personal projects. As I continue building my skills, I plan to explore more experimental builds, research projects, and emerging defensive technologies. 
+Welcome to my portfolio! I'm an early-career professional transitioning into information technology with an interest in defensive security, threat detection, identity management, and infrastructure support. I plan to use this page to share my learning journey and showcase my labs, technical write-ups, and personal projects. As I continue building my skills, I plan to explore more experimental builds, personal research projects & innovative defensive technologies. I look forward to growing, taking on new challenges, and finding opportunities to put my technical knowledge into practice.
 
 <br>
 
-CURRENTLY WORKING ON ⚒️ 
+**CURRENTLY WORKING ON:** 
 
-- **Certifications:** Preparing for THM SAL1 & CompTIA CySA+. 
-- **Home Lab:** Building and configuring virtual and hardware environments to practice system administration, networking, and defensive security. 
+▹ *Certifications:* Preparing for THM SAL1 & CompTIA CySA+ <br>
+▹ *Home Lab:* Building and configuring virtual & hardware environments to practice system administration, networking & defensive security <br>
 
 <br>
 
-CAREER GOALS 🏆💼 <br>
+**CAREER GOALS:** <br>
 
-Actively seeking roles as a **Cybersecurity Analyst, IT Support Specialist, or Data Center Technician**. I combine strong analytical troubleshooting with a security-first mindset to keep systems, hardware, and infrastructure running reliably.
+Actively seeking roles as a **Cybersecurity Analyst, IT Support Specialist, or Data Center Technician**.
 
 <br>
 
@@ -43,14 +41,14 @@ Actively seeking roles as a **Cybersecurity Analyst, IT Support Specialist, or D
 
 ### 🏛️ EDUCATION
 
-🎓 Information Security Analyst Training Program<br>
+🎓 Information Security Analyst Training Program <br>
 [Correlation One // Jul. 2026] <br>
 &emsp;-Honors Distinction
 
 ---
 
-🎓 Bachelor of Arts (B.A.) in Studio Arts<br>
-[California State University, Fullerton // May 2019] <br>
+🎓 Bachelor of Arts (B.A.) in Studio Arts <br>
+[California State University, Fullerton] <br>
 
 </td>
 
@@ -87,10 +85,10 @@ Actively seeking roles as a **Cybersecurity Analyst, IT Support Specialist, or D
 
 <br>
 
-| 🔗 **FEATURED REPOSITORY** | 📙 **DESCRIPTION** | 🛠️ **SKILLS** |
+| 🔗 **FEATURED REPOSITORY** | 🛡️ **DESCRIPTION** | 🛠️ **SKILLS** |
 | :--- | :--- | :--- | 
-| *[HomeCyberLab_Kyanite](https://github.com/earnesttavares/HomeCyberLab_Kyanite)* | Personal cybersecurity home lab designed for security monitoring, network analysis, and defensive security practice. | Kali Linux, Virtualization, Network Analysis, Security Monitoring, Lab Administration |  
-| *[Cybersec Portfolio Website](https://github.com/earnesttavares/earnesttavares.github.io)* | Professional cybersecurity portfolio featuring labs, technical write-ups, workshops, and home lab projects. | GitHub Pages, HTML/CSS, Jekyll, Markdown, Technical Documentation, Git Version Control | 
+| *[HomeCyberLab_Kyanite](https://github.com/earnesttavares/HomeCyberLab_Kyanite)* | Personal cybersecurity home lab designed for security monitoring, network analysis & defensive security practice. | Kali Linux, Virtualization, Network Analysis, Security Monitoring, Lab Administration |  
+| *[Cybersec Portfolio Website](https://github.com/earnesttavares/earnesttavares.github.io)* | Professional cybersecurity portfolio featuring labs, technical write-ups, workshops & home lab projects. | GitHub Pages, HTML/CSS, Jekyll, Markdown, Technical Documentation, Git Version Control | 
 
 <br>
 
